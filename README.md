@@ -277,4 +277,5 @@ Este proyecto es de uso educativo y fue creado como material de aprendizaje.
 
 > Este proyecto ha sido generado usando Claude Code y adaptado con fines educativos por Adrian Catalan.
 #   B a c k e n d - A P I  
+ #   B a c k e n d - A P I - p a r t e - 2  
  
